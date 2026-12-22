@@ -622,17 +622,10 @@ DLR - Depth from left to Rightp
 ## how to create Virtual Environment.
 ```
 python -m virtualenv -p 3.11 icevenv
+## List Comprehensions
 
 ```
-
-
-
-
- 
-
-
-
-                                                              
+https://www.youtube.com/watch?v=Tzv3f8eEQdM&list=PL4eU-_ytIUt8oN3Mqp1reD8_xeVNMn0EW                                                 
 
 
 
